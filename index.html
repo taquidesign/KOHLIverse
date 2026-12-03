@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KOHLIverse | The Ultimate Fan Universe</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #080710;
+      color: white;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 8%;
+      border-bottom: 1px solid #292333;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: bold;
+      color: #d6ad65;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: #ddd;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 14px;
+    }
+
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 60px 20px;
+      background:
+        radial-gradient(ellipse at center, #302044 0%, #080710 70%);
+    }
+
+    .tag {
+      color: #d6ad65;
+      letter-spacing: 5px;
+      font-size: 12px;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: clamp(45px, 9vw, 100px);
+      letter-spacing: 5px;
+      color: #f4d69c;
+    }
+
+    .hero p {
+      color: #c5bdce;
+      margin: 22px 0 35px;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      background: #d6ad65;
+      color: #100d15;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .sections {
+      padding: 65px 8%;
+      text-align: center;
+    }
+
+    .sections h2 {
+      color: #d6ad65;
+      font-size: 32px;
+      margin-bottom: 35px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #171321;
+      border: 1px solid #382b48;
+      padding: 35px 20px;
+      border-radius: 12px;
+    }
+
+    .card h3 {
+      color: #f4d69c;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #aaa2b5;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #93899f;
+      border-top: 1px solid #292333;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">KOHLIverse</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#legacy">Legacy</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#community">Community</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="tag">THE KINGDOM OF 18</div>
+    <h1>KOHLIverse</h1>
+    <p>
+      One Legend. Millions of Fans. One Universe.<br>
+      Celebrating the legacy of Virat Kohli.
+    </p>
+    <a href="#legacy" class="btn">EXPLORE THE UNIVERSE</a>
+  </section>
+
+  <section class="sections" id="legacy">
+    <h2>Explore KOHLIverse</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>The Book of Kohli</h3>
+        <p>Explore the journey, achievements and records of a legend.</p>
+      </div>
+
+      <div class="card" id="quiz">
+        <h3>Kohli Fan Quiz</h3>
+        <p>Test your knowledge and compete with fans every week.</p>
+      </div>
+
+      <div class="card">
+        <h3>Fan Leaderboard</h3>
+        <p>Discover the most knowledgeable Kohli fans.</p>
+      </div>
+
+      <div class="card">
+        <h3>Live Cricket Centre</h3>
+        <p>Stay connected with cricket matches and live scores.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="community">
+    KOHLIverse © 2026 | A Tribute to Virat Kohli
+  </footer>
+
+</body>
+</html>
