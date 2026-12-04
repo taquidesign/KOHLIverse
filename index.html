@@ -2,183 +2,464 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KOHLIverse | The Ultimate Fan Universe</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<title>KOHLIverse | The Ultimate Fan Universe</title>
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #080710;
-      color: white;
-    }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 25px 8%;
-      border-bottom: 1px solid #292333;
-    }
+:root {
+  --gold: #d6ad65;
+  --light-gold: #f4d69c;
+  --dark: #080710;
+  --purple: #302044;
+  --card: #171321;
+  --muted: #aaa2b5;
+}
 
-    .logo {
-      font-size: 27px;
-      font-weight: bold;
-      color: #d6ad65;
-      letter-spacing: 2px;
-    }
+html {
+  scroll-behavior: smooth;
+}
 
-    nav a {
-      color: #ddd;
-      text-decoration: none;
-      margin-left: 25px;
-      font-size: 14px;
-    }
+body {
+  font-family: Arial, sans-serif;
+  background: var(--dark);
+  color: white;
+  overflow-x: hidden;
+}
 
-    .hero {
-      min-height: 75vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 60px 20px;
-      background:
-        radial-gradient(ellipse at center, #302044 0%, #080710 70%);
-    }
+/* NAVIGATION */
 
-    .tag {
-      color: #d6ad65;
-      letter-spacing: 5px;
-      font-size: 12px;
-      margin-bottom: 25px;
-    }
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 23px 8%;
+  border-bottom: 1px solid #292333;
+  background: rgba(8,7,16,0.95);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
 
-    h1 {
-      font-size: clamp(45px, 9vw, 100px);
-      letter-spacing: 5px;
-      color: #f4d69c;
-    }
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: var(--gold);
+  letter-spacing: 2px;
+}
 
-    .hero p {
-      color: #c5bdce;
-      margin: 22px 0 35px;
-      font-size: 17px;
-      line-height: 1.7;
-    }
+nav {
+  display: flex;
+  gap: 25px;
+}
 
-    .btn {
-      display: inline-block;
-      padding: 15px 30px;
-      background: #d6ad65;
-      color: #100d15;
-      text-decoration: none;
-      border-radius: 5px;
-      font-weight: bold;
-    }
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
 
-    .sections {
-      padding: 65px 8%;
-      text-align: center;
-    }
+nav a:hover {
+  color: var(--gold);
+}
 
-    .sections h2 {
-      color: #d6ad65;
-      font-size: 32px;
-      margin-bottom: 35px;
-    }
+/* HERO SECTION */
 
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 70px 20px;
+  position: relative;
+  background:
+    radial-gradient(ellipse at center, #302044 0%, #15101f 45%, #080710 80%);
+}
 
-    .card {
-      background: #171321;
-      border: 1px solid #382b48;
-      padding: 35px 20px;
-      border-radius: 12px;
-    }
+.tag {
+  color: var(--gold);
+  letter-spacing: 6px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
 
-    .card h3 {
-      color: #f4d69c;
-      margin-bottom: 12px;
-    }
+.hero h1 {
+  font-size: clamp(48px, 10vw, 110px);
+  letter-spacing: 5px;
+  color: var(--light-gold);
+  text-shadow: 0 0 35px rgba(214,173,101,0.2);
+}
 
-    .card p {
-      color: #aaa2b5;
-      line-height: 1.6;
-    }
+.hero-description {
+  color: #c5bdce;
+  margin: 25px 0 35px;
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 650px;
+}
 
-    footer {
-      text-align: center;
-      padding: 30px;
-      color: #93899f;
-      border-top: 1px solid #292333;
-    }
-  </style>
+.hero-number {
+  font-size: 22px;
+  color: var(--gold);
+  letter-spacing: 8px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 16px 32px;
+  background: var(--gold);
+  color: #100d15;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: var(--light-gold);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(214,173,101,0.2);
+}
+
+/* INTRO */
+
+.intro {
+  text-align: center;
+  padding: 55px 20px;
+  border-bottom: 1px solid #292333;
+}
+
+.intro h2 {
+  color: var(--light-gold);
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.intro p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+/* MAIN SECTIONS */
+
+.sections {
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.section-tag {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 11px;
+  margin-bottom: 15px;
+}
+
+.sections h2 {
+  color: var(--light-gold);
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.section-description {
+  color: var(--muted);
+  margin-bottom: 45px;
+  line-height: 1.7;
+}
+
+/* CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: linear-gradient(145deg, #20192b, #12101a);
+  border: 1px solid #382b48;
+  padding: 38px 23px;
+  border-radius: 13px;
+  transition: 0.3s;
+  text-align: left;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  border-color: var(--gold);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.card-icon {
+  font-size: 32px;
+  margin-bottom: 22px;
+}
+
+.card h3 {
+  color: var(--light-gold);
+  margin-bottom: 14px;
+  font-size: 21px;
+}
+
+.card p {
+  color: var(--muted);
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* FEATURED SECTION */
+
+.featured {
+  padding: 75px 8%;
+  text-align: center;
+  background: linear-gradient(120deg, #171021, #0b0912);
+  border-top: 1px solid #292333;
+  border-bottom: 1px solid #292333;
+}
+
+.featured h2 {
+  color: var(--gold);
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.featured p {
+  color: var(--muted);
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 35px 20px;
+  color: #93899f;
+}
+
+footer .footer-logo {
+  color: var(--gold);
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+footer p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+  header {
+    flex-direction: column;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  nav {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 75vh;
+  }
+
+  .hero h1 {
+    letter-spacing: 2px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .sections {
+    padding: 60px 6%;
+  }
+
+  .sections h2 {
+    font-size: 29px;
+  }
+}
+
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="logo">KOHLIverse</div>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#legacy">Legacy</a>
-      <a href="#quiz">Quiz</a>
-      <a href="#community">Community</a>
-    </nav>
-  </header>
+<!-- NAVIGATION -->
 
-  <section class="hero" id="home">
-    <div class="tag">THE KINGDOM OF 18</div>
-    <h1>KOHLIverse</h1>
-    <p>
-      One Legend. Millions of Fans. One Universe.<br>
-      Celebrating the legacy of Virat Kohli.
-    </p>
-    <a href="#legacy" class="btn">EXPLORE THE UNIVERSE</a>
-  </section>
+<header>
 
-  <section class="sections" id="legacy">
-    <h2>Explore KOHLIverse</h2>
+  <div class="logo">KOHLIverse</div>
 
-    <div class="cards">
-      <div class="card">
-        <h3>The Book of Kohli</h3>
-        <p>Explore the journey, achievements and records of a legend.</p>
-      </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#legacy">Legacy</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#leaderboard">Leaderboard</a>
+    <a href="#community">Community</a>
+  </nav>
 
-      <div class="card" id="quiz">
-        <h3>Kohli Fan Quiz</h3>
-        <p>Test your knowledge and compete with fans every week.</p>
-      </div>
+</header>
 
-      <div class="card">
-        <h3>Fan Leaderboard</h3>
-        <p>Discover the most knowledgeable Kohli fans.</p>
-      </div>
+<!-- HERO -->
 
-      <div class="card">
-        <h3>Live Cricket Centre</h3>
-        <p>Stay connected with cricket matches and live scores.</p>
-      </div>
+<section class="hero" id="home">
+
+  <div class="tag">THE KINGDOM OF 18</div>
+
+  <h1>KOHLIverse</h1>
+
+  <div class="hero-number">THE LEGACY OF 18</div>
+
+  <p class="hero-description">
+    One Legend. Millions of Fans. One Universe.
+    <br>
+    Celebrating the legendary journey of Virat Kohli.
+    One Legacy. One Number 18.
+  </p>
+
+  <a href="#legacy" class="btn">
+    EXPLORE KOHLIverse
+  </a>
+
+</section>
+
+<!-- INTRO -->
+
+<section class="intro">
+
+  <h2>More Than Just Cricket.</h2>
+
+  <p>
+    A universe dedicated to the records, achievements,
+    passion and unforgettable legacy of Virat Kohli.
+  </p>
+
+</section>
+
+<!-- EXPLORE -->
+
+<section class="sections" id="legacy">
+
+  <div class="section-tag">DISCOVER THE UNIVERSE</div>
+
+  <h2>Explore KOHLIverse</h2>
+
+  <p class="section-description">
+    Everything about the King. All in one place.
+  </p>
+
+  <div class="cards">
+
+    <div class="card">
+
+      <div class="card-icon">👑</div>
+
+      <h3>The Book of Kohli</h3>
+
+      <p>
+        Explore the complete journey, achievements,
+        milestones and records of a legend.
+      </p>
+
     </div>
-  </section>
 
-  <footer id="community">
-    KOHLIverse © 2026 | A Tribute to Virat Kohli
-  </footer>
+    <div class="card" id="quiz">
+
+      <div class="card-icon">🏆</div>
+
+      <h3>Quiz Championship</h3>
+
+      <p>
+        Test your Kohli knowledge and compete
+        with fans in our weekly quiz competition.
+      </p>
+
+    </div>
+
+    <div class="card" id="leaderboard">
+
+      <div class="card-icon">🥇</div>
+
+      <h3>Fan Leaderboard</h3>
+
+      <p>
+        Discover the top five most knowledgeable
+        Kohli fans every week.
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="card-icon">🏏</div>
+
+      <h3>Live Cricket Centre</h3>
+
+      <p>
+        Stay connected with cricket matches,
+        match updates and live scores.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FEATURED -->
+
+<section class="featured" id="community">
+
+  <div class="section-tag">ONE LEGEND. ONE LEGACY.</div>
+
+  <h2>18 Is More Than A Number.</h2>
+
+  <p>
+    It's passion. It's dedication. It's the spirit
+    of never giving up.
+    Welcome to KOHLIverse — a tribute to greatness.
+  </p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div class="footer-logo">KOHLIverse</div>
+
+  <p>
+    A Tribute to Virat Kohli
+    <br>
+    KOHLIverse © 2026
+    <br>
+    One Legend. Millions of Fans. One Universe.
+  </p>
+
+</footer>
 
 </body>
 </html>
-<h1>KOHLIverse</h1>
-One Legend. Millions of Fans. One Universe.
